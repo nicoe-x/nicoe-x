@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/nicoe-x?tab=repositories">我的仓库</a> ·
-  <a href="https://github.com/nicoe-x/wjx_auto_answer">小工具</a> ·
+  <a href="https://github.com/nicoe-x/C-clean">小工具</a> ·
   <a href="https://github.com/nicoe-x?tab=stars">我的收藏</a>
 </p>
 
