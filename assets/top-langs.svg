@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="148" viewBox="0 0 560 148" role="img" aria-label="常用语言占比">
+<rect width="560" height="148" rx="12" fill="#0B1424"/>
+<rect x="0.5" y="0.5" width="559" height="147" rx="12" fill="none" stroke="#1E2A3F"/>
+<clipPath id="bar"><rect x="24" y="28" width="512" height="12" rx="6"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="24.0" y="28" width="344.2" height="12" fill="#e34c26"/>
+<rect x="368.2" y="28" width="82.9" height="12" fill="#3572A5"/>
+<rect x="451.1" y="28" width="76.2" height="12" fill="#f1e05a"/>
+<rect x="527.3" y="28" width="4.1" height="12" fill="#00ADD8"/>
+<rect x="531.4" y="28" width="3.2" height="12" fill="#b07219"/>
+<rect x="534.6" y="28" width="2.0" height="12" fill="#8b949e"/>
+</g>
+<circle cx="29" cy="68" r="5" fill="#e34c26"/>
+<text x="42" y="72" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#C7D0DE">HTML <tspan fill="#8FA3BC">67.22%</tspan></text>
+<circle cx="293" cy="68" r="5" fill="#3572A5"/>
+<text x="306" y="72" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#C7D0DE">Python <tspan fill="#8FA3BC">16.20%</tspan></text>
+<circle cx="29" cy="96" r="5" fill="#f1e05a"/>
+<text x="42" y="100" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#C7D0DE">JavaScript <tspan fill="#8FA3BC">14.88%</tspan></text>
+<circle cx="293" cy="96" r="5" fill="#00ADD8"/>
+<text x="306" y="100" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#C7D0DE">Go <tspan fill="#8FA3BC">0.81%</tspan></text>
+<circle cx="29" cy="124" r="5" fill="#b07219"/>
+<text x="42" y="128" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#C7D0DE">Java <tspan fill="#8FA3BC">0.63%</tspan></text>
+<circle cx="293" cy="124" r="5" fill="#8b949e"/>
+<text x="306" y="128" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#C7D0DE">其他 <tspan fill="#8FA3BC">0.26%</tspan></text>
+</svg>
