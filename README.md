@@ -22,6 +22,10 @@
 
 新的作品，敬请期待...
 
+### 03 / 常用语言
+
+![常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=nicoe-x&layout=compact&langs_count=8&card_width=560&hide_title=true&hide_border=true&bg_color=0B1424&title_color=E3C078&text_color=C7D0DE)
+
 ---
 
 <p align="center"><sub>十二 / Nicoe · 懒惰是人类进步的源动力</sub></p>
