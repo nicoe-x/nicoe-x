@@ -24,7 +24,7 @@
 
 ### 03 / 常用语言
 
-![常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=nicoe-x&layout=compact&langs_count=8&card_width=560&hide_title=true&hide_border=true&bg_color=0B1424&title_color=E3C078&text_color=C7D0DE)
+<img src="./assets/top-langs.svg" width="560" alt="常用语言" />
 
 ---
 
